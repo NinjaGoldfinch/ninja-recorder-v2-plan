@@ -1,4 +1,15 @@
-# ninja-recorder v2 — plan
+# ninja-recorder v2 — plan (deprecated)
+
+> [!IMPORTANT]
+> **This repository is deprecated and archived.**
+> [ninja-recorder](https://github.com/NinjaGoldfinch/ninja-recorder), the
+> application this plan was written for, has been superseded by
+> [NinjaGoldfinch/kage-recorder](https://github.com/NinjaGoldfinch/kage-recorder),
+> and development has moved there.
+>
+> Nothing here is maintained any more. The plan, the decisions and the
+> measurements are kept for history only, as they stood on 2026-12-05. They
+> describe ninja-recorder v2, not kage-recorder.
 
 Planning, design and decision log for version 2 of
 [ninja-recorder](https://github.com/NinjaGoldfinch/ninja-recorder).
